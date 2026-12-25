@@ -13,8 +13,6 @@ pendular_diagram/public/src/midi/
 *.mp3
 *.wav
 *.ogg
-*.mid
-*.midi
 
 # Images
 *.png
